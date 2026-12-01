@@ -27,6 +27,6 @@ body {
 .score {
     font-family: 'DS-DIGI' ;
     font-weight: bold;
-    color: red;
+    color: rgb(255, 142, 36);
     font-size: 80px;
 }
